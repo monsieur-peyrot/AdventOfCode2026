@@ -6,4 +6,6 @@ Les fichiers sont numérotées par jours et par parties. Certains jours nécessi
 
 * Le jour 6 nécessite le module graphe (Graphes.py) qui est le module que j'utilise pour l'enseignement des graphes en spécialité NSI de Terminale (en version un peu modifiée)
 
-TO DO : Day 7 part 2
+TO DO :
+- Day 7 part 2
+- Day 8 part 2
